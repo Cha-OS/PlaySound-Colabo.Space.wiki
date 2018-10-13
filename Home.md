@@ -1,6 +1,10 @@
 Welcome to the PlaySound-Colabo.Space wiki!
 
-[Colabo-contribution](https://github.com/Cha-OS/PlaySound-Colabo.Space/wiki/Colabo-contribution)
+[PlaySound Manifesto](PlaySound-Manifesto)
+
+[TODO](TODO)
 
 [Colabo-contribution](Colabo-contribution)
-[Colabo-contribution](./Colabo-contribution)
+
+[Potential PlaySound Events](Potential-PlaySound-Events)
+
