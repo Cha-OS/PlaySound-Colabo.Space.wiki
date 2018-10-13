@@ -14,6 +14,27 @@ TBD
 
 ***ReMakingTesla*** workshop augmented with PlaySound support of performances
 
+## PlaySound sounds
+
+Alessia
++ [Joy sounds](http://www.playsound.space/sounds=68434,243406,101246,73513,128558,243648,242930,253598)
+Mathieu
+  + A slightly better ["anticipation"](https://collect.qmul.ac.uk/down?t=5DS0P15RLTG35O1T/5D1252N9L6L4U1GS01IGPD0)
+  + you can download audio clips i made here [(emotion is in file title)](https://collect.qmul.ac.uk/down?t=4PU156QK6RSPMNTS/4T6250N1I611FNHK5TAJL7O)
+    + fear
+    + sadness
+    + joy
+    + in txt file, you will find list of sounds to credit for each.
+  + you can download audio clips i made here (emotion is in file title):
+https://collect.qmul.ac.uk/down?t=5DTGJ1LPL5N01CMJ/4P73DAK9975AUPLSKR256TO
+    + disgust
+    + trust
+    + surprise
+    + anticipation
+    + in txt file, you will find list of sounds to credit for each.
+  + Cheers,
+  + Mathieu Barthet
+
 ## In a nutshell
 
 + we are using **collaborative augmentation** Tools and Methodologies (articulated through  [Colabo.space](http://colabo.space/)) to help building and rolling **the wheel (a dialogue) between Science->Art->Society**
