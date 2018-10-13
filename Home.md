@@ -1,4 +1,4 @@
-Welcome to the PlaySound-Colabo.Space wiki!
+Welcome to the wiki
 
 [PlaySound Manifesto](PlaySound-Manifesto)
 
