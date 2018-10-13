@@ -56,10 +56,4 @@ Extension of PS to support more advanced use-cases and methodologies that you/we
     + [CoLaboArthon](http://cha-os.org/colaboarthon/)
     + [Poetry on the Road](http://colabo.space/colaboarthon/poetry_on_the_road/)
     + DialoGame
-+ For examples check 
-
-### ReMakingTesla events augmented with Colabo.Space
-
-#### Everydays Heroes (Dresden, Germany)
-
-+ TBD
++ For examples check
