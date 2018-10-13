@@ -4,8 +4,11 @@ Video material:
 
 [Tender Buttons | Sound | Space](https://www.youtube.com/watch?v=NaTUOSEDFQg&feature=youtu.be)
 
+TBD (To Be Done)
+
 # Brazil
 
+TBD
 
 # Workshop at PTW (New York, USA) (September 2018)
 
