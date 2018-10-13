@@ -8,7 +8,7 @@ NOTE: Sasha Rudan is part of the Audio-Common (QMUL) team, PlaySound team, Colab
 
 ## PlaySound mission is safe! :)
 
-None of this will affect, primary mission of PlaySound, described in the accompanied [PlaySound Manifesto](./PlaySound-Manifesto.md) document.
+None of this will affect, primary mission of PlaySound, described in the accompanied [PlaySound Manifesto](./PlaySound-Manifesto) document.
 
 For example, there was missunderstanding that we want to put AI inside of the PlaySound. This came from the section that was describing the PTW event. The AI and other parts, were describing the **aspects of the workshop**, tools and methodologies, and PlaySound was just one of the jiggs in the workshop puzzle. As you saw, the original PlaySound was used without any extensions, etc.
 
